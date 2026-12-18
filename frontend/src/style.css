@@ -108,13 +108,11 @@ footer { border-top:1px solid var(--line) }
 select,input { appearance:auto; background:white; border:1px solid #aebbaf; padding:10px 12px; font-size:15px;
   border-radius:10px; max-width:100%; min-height:46px; font-weight:500 }
 .note { color:var(--muted); font-size:14px; margin-top:17px }
-.notice,.loading { display:flex; gap:12px; padding:18px; align-items:flex-start; font-size:15px;
+.notice { display:flex; gap:12px; padding:18px; align-items:flex-start; font-size:15px;
   margin-block:16px; border-radius:12px; line-height:1.55; overflow-wrap:anywhere }
 .notice.error { background:#ffede2; color:#8d3219 }
-.notice.error .link { margin-inline-start:14px }
 .warning { background:#fff2d9; color:#804520 }
 .warning p { color:inherit; font-size:14px; margin-bottom:8px }
-.loading { align-items:center; justify-content:center }
 .spinner { width:1.2em; height:1.2em; border:2px solid currentColor; border-inline-end-color:transparent;
   border-radius:50%; animation:spin .75s linear infinite }
 @keyframes spin { to {transform:rotate(1turn)} }

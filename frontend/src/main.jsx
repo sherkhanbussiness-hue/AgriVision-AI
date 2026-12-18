@@ -1,8 +1,8 @@
-import { useEffect, useLayoutEffect, useState } from 'react'
+import { useLayoutEffect, useState } from 'react'
 import { createRoot } from 'react-dom/client'
 import { Globe2, Menu, X } from 'lucide-react'
-import { Brand, Language, LoadState, useText } from './ui'
-import { request } from './api'
+import { Brand, Language, useText } from './ui'
+import project from './project.json'
 import { Home, About } from './Overview'
 import { Predict } from './Predict'
 import { Compare } from './Compare'
@@ -10,11 +10,11 @@ import { Dataset } from './Dataset'
 import './style.css'
 
 const pages = {
-  '/': ['Home', 'ہوم', Home, ['metadata']],
-  '/predict': ['Predict', 'پیش گوئی', Predict, ['metadata', 'samples']],
-  '/compare': ['Compare', 'موازنہ', Compare, ['metrics', 'metadata']],
-  '/dataset': ['Dataset', 'ڈیٹا', Dataset, ['metadata']],
-  '/about': ['About', 'تعارف', About, ['metadata', 'metrics']],
+  '/': ['Home', 'ہوم', Home],
+  '/predict': ['Predict', 'پیش گوئی', Predict],
+  '/compare': ['Compare', 'موازنہ', Compare],
+  '/dataset': ['Dataset', 'ڈیٹا', Dataset],
+  '/about': ['About', 'تعارف', About],
 }
 const path = location.pathname.replace(/\/+$/, '') || '/'
 const current = pages[path]
@@ -45,22 +45,10 @@ function Header({ urdu, setUrdu }) {
 
 function Content() {
   const t = useText()
-  const [state, setState] = useState({})
-  const [retry, setRetry] = useState(0)
-  useEffect(() => {
-    if (!current) return
-    let active = true
-    const keys = current[3]
-    Promise.all(keys.map(key => request(key))).then(values => {
-      if (active) setState({ data: Object.fromEntries(keys.map((k, i) => [k, values[i]])) })
-    }).catch(() => { if (active) setState({ failed: true }) })
-    return () => { active = false }
-  }, [retry])
   if (!current) return <div className="wrap page"><h1>404</h1><a href="/">{t('Back home','ہوم پر جائیں')}</a></div>
   const Page = current[2]
-  const status = <LoadState failed={state.failed} onRetry={() => { setState({}); setRetry(retry + 1) }}/>
-  if (!state.data && path !== '/') return <div className="wrap page">{status}</div>
-  return <Page {...state.data} status={status}/>
+  // These API responses only change with the trained experiment. Predictions stay live.
+  return <Page {...project}/>
 }
 
 function App() {

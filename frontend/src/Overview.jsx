@@ -25,9 +25,9 @@ function Specimen() {
   </div>
 }
 
-export function Home({ metadata, status }) {
+export function Home({ metadata }) {
   const t = useText()
-  const stats = metadata && [
+  const stats = [
     [Bean, number(metadata.audit.rows), t('Beans in the dataset','ڈیٹا میں دانے')],
     [Ruler, metadata.features.length, t('Measurements per bean','ہر دانے کی پیمائشیں')],
     [Sprout, metadata.classes.length, t('Bean varieties','لوبیا کی اقسام')],
@@ -49,10 +49,10 @@ export function Home({ metadata, status }) {
       </div>
       <Specimen/>
     </section>
-    {stats ? <div className="stats">{stats.map(([Icon, value, label]) =>
+    <div className="stats">{stats.map(([Icon, value, label]) =>
       <div key={label}><Icon size={36} strokeWidth={1.4}/><div>
         <strong>{value}</strong><span>{label}</span>
-      </div></div>)}</div> : status}
+      </div></div>)}</div>
     <section className="goal">
       <div><p className="eyebrow">{t('Our goal','ہمارا مقصد')}</p>
         <h2>{t('Five ways to identify a bean','ایک دانہ، پانچ ماڈل')}</h2></div>

@@ -1,0 +1,989 @@
+{
+  "metadata": {
+    "features": [
+      "Area",
+      "Perimeter",
+      "MajorAxisLength",
+      "MinorAxisLength",
+      "AspectRation",
+      "Eccentricity",
+      "ConvexArea",
+      "EquivDiameter",
+      "Extent",
+      "Solidity",
+      "roundness",
+      "Compactness",
+      "ShapeFactor1",
+      "ShapeFactor2",
+      "ShapeFactor3",
+      "ShapeFactor4"
+    ],
+    "classes": [
+      "BARBUNYA",
+      "BOMBAY",
+      "CALI",
+      "DERMASON",
+      "HOROZ",
+      "SEKER",
+      "SIRA"
+    ],
+    "models": {
+      "svm": "SVM",
+      "knn": "KNN",
+      "random_forest": "Random Forest",
+      "decision_tree": "Decision Tree",
+      "naive_bayes": "Gaussian Naive Bayes"
+    },
+    "limits": {
+      "rows": 500,
+      "bytes": 1048576
+    },
+    "train_ranges": {
+      "Area": {
+        "min": 20420.0,
+        "max": 248424.0
+      },
+      "Perimeter": {
+        "min": 524.736,
+        "max": 1895.94
+      },
+      "MajorAxisLength": {
+        "min": 183.6011650038393,
+        "max": 726.3734931585373
+      },
+      "MinorAxisLength": {
+        "min": 122.51265345074418,
+        "max": 460.1984968278401
+      },
+      "AspectRation": {
+        "min": 1.0248675960667681,
+        "max": 2.430306446836626
+      },
+      "Eccentricity": {
+        "min": 0.21895126335356507,
+        "max": 0.9114229684680053
+      },
+      "ConvexArea": {
+        "min": 20684.0,
+        "max": 251082.0
+      },
+      "EquivDiameter": {
+        "min": 161.24376423134018,
+        "max": 562.4084464704349
+      },
+      "Extent": {
+        "min": 0.55531471681117,
+        "max": 0.8661946405648266
+      },
+      "Solidity": {
+        "min": 0.9192461570857022,
+        "max": 0.9946774999456888
+      },
+      "roundness": {
+        "min": 0.4896182562412148,
+        "max": 0.9906853996160323
+      },
+      "Compactness": {
+        "min": 0.6405767589768725,
+        "max": 0.9873029693778109
+      },
+      "ShapeFactor1": {
+        "min": 0.0027780126683855494,
+        "max": 0.010451169324378654
+      },
+      "ShapeFactor2": {
+        "min": 0.0005669885118613251,
+        "max": 0.0036649719644516834
+      },
+      "ShapeFactor3": {
+        "min": 0.41033858414131424,
+        "max": 0.9747671533422431
+      },
+      "ShapeFactor4": {
+        "min": 0.9476874027098624,
+        "max": 0.9997325300471389
+      }
+    },
+    "audit": {
+      "rows": 13611,
+      "clean_rows": 13543,
+      "duplicates": 68,
+      "class_counts": {
+        "BARBUNYA": 1322,
+        "BOMBAY": 522,
+        "CALI": 1630,
+        "DERMASON": 3546,
+        "HOROZ": 1928,
+        "SEKER": 2027,
+        "SIRA": 2636
+      },
+      "clean_class_counts": {
+        "BARBUNYA": 1322,
+        "BOMBAY": 522,
+        "CALI": 1630,
+        "DERMASON": 3546,
+        "HOROZ": 1860,
+        "SEKER": 2027,
+        "SIRA": 2636
+      }
+    },
+    "split": {
+      "test_rows": 2709
+    }
+  },
+  "metrics": {
+    "winner": "svm",
+    "ranking": [
+      "svm",
+      "knn",
+      "random_forest",
+      "decision_tree",
+      "naive_bayes"
+    ],
+    "classes": [
+      "BARBUNYA",
+      "BOMBAY",
+      "CALI",
+      "DERMASON",
+      "HOROZ",
+      "SEKER",
+      "SIRA"
+    ],
+    "models": {
+      "svm": {
+        "name": "SVM",
+        "cv_mean": 0.9437643064202934,
+        "cv_std": 0.004680899843485886,
+        "accuracy": 0.9235880398671097,
+        "macro_precision": 0.9355586211597321,
+        "macro_recall": 0.9340051426555059,
+        "macro_f1": 0.9347267661661783,
+        "confusion_matrix": [
+          [
+            242,
+            0,
+            15,
+            0,
+            0,
+            3,
+            5
+          ],
+          [
+            0,
+            104,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            10,
+            0,
+            306,
+            0,
+            6,
+            2,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            655,
+            0,
+            11,
+            43
+          ],
+          [
+            2,
+            0,
+            7,
+            5,
+            349,
+            0,
+            9
+          ],
+          [
+            5,
+            0,
+            1,
+            5,
+            0,
+            387,
+            8
+          ],
+          [
+            3,
+            0,
+            2,
+            51,
+            5,
+            7,
+            459
+          ]
+        ]
+      },
+      "knn": {
+        "name": "KNN",
+        "cv_mean": 0.9374432485306488,
+        "cv_std": 0.004167316566516249,
+        "accuracy": 0.9191583610188261,
+        "macro_precision": 0.9334201378768989,
+        "macro_recall": 0.9293635574150283,
+        "macro_f1": 0.930908464602954,
+        "confusion_matrix": [
+          [
+            231,
+            0,
+            21,
+            0,
+            1,
+            4,
+            8
+          ],
+          [
+            0,
+            104,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            314,
+            0,
+            6,
+            2,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            646,
+            0,
+            15,
+            48
+          ],
+          [
+            0,
+            0,
+            11,
+            4,
+            349,
+            0,
+            8
+          ],
+          [
+            5,
+            0,
+            0,
+            6,
+            0,
+            382,
+            13
+          ],
+          [
+            3,
+            0,
+            1,
+            46,
+            6,
+            7,
+            464
+          ]
+        ]
+      },
+      "random_forest": {
+        "name": "Random Forest",
+        "cv_mean": 0.9360526174779549,
+        "cv_std": 0.005268810768920764,
+        "accuracy": 0.9147286821705426,
+        "macro_precision": 0.9285192064284538,
+        "macro_recall": 0.9261738048084887,
+        "macro_f1": 0.9272154307063889,
+        "confusion_matrix": [
+          [
+            236,
+            0,
+            17,
+            0,
+            1,
+            3,
+            8
+          ],
+          [
+            0,
+            104,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            10,
+            0,
+            305,
+            0,
+            5,
+            2,
+            4
+          ],
+          [
+            0,
+            0,
+            0,
+            649,
+            0,
+            14,
+            46
+          ],
+          [
+            1,
+            0,
+            10,
+            4,
+            350,
+            0,
+            7
+          ],
+          [
+            4,
+            0,
+            0,
+            6,
+            0,
+            386,
+            10
+          ],
+          [
+            3,
+            0,
+            1,
+            56,
+            6,
+            13,
+            448
+          ]
+        ]
+      },
+      "decision_tree": {
+        "name": "Decision Tree",
+        "cv_mean": 0.9241937185282323,
+        "cv_std": 0.007422725792840816,
+        "accuracy": 0.9080841638981174,
+        "macro_precision": 0.9207132646570866,
+        "macro_recall": 0.9184385010424048,
+        "macro_f1": 0.9195049910385958,
+        "confusion_matrix": [
+          [
+            233,
+            0,
+            19,
+            0,
+            1,
+            2,
+            10
+          ],
+          [
+            0,
+            104,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            17,
+            0,
+            298,
+            0,
+            5,
+            1,
+            5
+          ],
+          [
+            0,
+            0,
+            0,
+            651,
+            0,
+            14,
+            44
+          ],
+          [
+            2,
+            0,
+            10,
+            5,
+            347,
+            0,
+            8
+          ],
+          [
+            9,
+            0,
+            0,
+            7,
+            0,
+            381,
+            9
+          ],
+          [
+            3,
+            0,
+            0,
+            60,
+            5,
+            13,
+            446
+          ]
+        ]
+      },
+      "naive_bayes": {
+        "name": "Gaussian Naive Bayes",
+        "cv_mean": 0.9067666089707958,
+        "cv_std": 0.006269233972420344,
+        "accuracy": 0.8973791066814323,
+        "macro_precision": 0.9087969100133079,
+        "macro_recall": 0.9084186098674271,
+        "macro_f1": 0.9075555782474466,
+        "confusion_matrix": [
+          [
+            210,
+            0,
+            41,
+            0,
+            1,
+            2,
+            11
+          ],
+          [
+            0,
+            104,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            18,
+            0,
+            302,
+            0,
+            5,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            610,
+            0,
+            21,
+            78
+          ],
+          [
+            0,
+            0,
+            10,
+            4,
+            352,
+            0,
+            6
+          ],
+          [
+            8,
+            0,
+            0,
+            5,
+            0,
+            380,
+            13
+          ],
+          [
+            3,
+            0,
+            0,
+            32,
+            11,
+            8,
+            473
+          ]
+        ]
+      }
+    }
+  },
+  "samples": [
+    {
+      "excel_row": 3317,
+      "true_label": "BARBUNYA",
+      "features": {
+        "Area": 90639.0,
+        "Perimeter": 1168.3990000000001,
+        "MajorAxisLength": 405.8089767438823,
+        "MinorAxisLength": 286.5421368997858,
+        "AspectRation": 1.4162279277124552,
+        "Eccentricity": 0.7081111028008327,
+        "ConvexArea": 92250.0,
+        "EquivDiameter": 339.71334842076845,
+        "Extent": 0.7805900995556168,
+        "Solidity": 0.9825365853658536,
+        "roundness": 0.8343391377172799,
+        "Compactness": 0.837126253703282,
+        "ShapeFactor1": 0.004477200506888671,
+        "ShapeFactor2": 0.0013562824946577307,
+        "ShapeFactor3": 0.7007803646392916,
+        "ShapeFactor4": 0.9924647235946825
+      }
+    },
+    {
+      "excel_row": 2754,
+      "true_label": "BARBUNYA",
+      "features": {
+        "Area": 70718.0,
+        "Perimeter": 1060.02,
+        "MajorAxisLength": 362.1831184834754,
+        "MinorAxisLength": 249.03968185350118,
+        "AspectRation": 1.4543189092914575,
+        "Eccentricity": 0.7260829727408595,
+        "ConvexArea": 72065.0,
+        "EquivDiameter": 300.0682491110668,
+        "Extent": 0.7317522402268165,
+        "Solidity": 0.9813085409005758,
+        "roundness": 0.7908820428900682,
+        "Compactness": 0.8284987173546505,
+        "ShapeFactor1": 0.00512151246476817,
+        "ShapeFactor2": 0.001488488070623976,
+        "ShapeFactor3": 0.686410124658301,
+        "ShapeFactor4": 0.9982592238196739
+      }
+    },
+    {
+      "excel_row": 2481,
+      "true_label": "BARBUNYA",
+      "features": {
+        "Area": 65901.0,
+        "Perimeter": 989.689,
+        "MajorAxisLength": 320.09171938180964,
+        "MinorAxisLength": 262.74086812786555,
+        "AspectRation": 1.2182791419644456,
+        "Eccentricity": 0.5711726559146328,
+        "ConvexArea": 67032.0,
+        "EquivDiameter": 289.6683607810697,
+        "Extent": 0.7671202579533681,
+        "Solidity": 0.9831274615109201,
+        "roundness": 0.8454820314318248,
+        "Compactness": 0.9049542466781199,
+        "ShapeFactor1": 0.004857160276502779,
+        "ShapeFactor2": 0.0020094105904464405,
+        "ShapeFactor3": 0.8189421885807635,
+        "ShapeFactor4": 0.9977001868226579
+      }
+    },
+    {
+      "excel_row": 3665,
+      "true_label": "BOMBAY",
+      "features": {
+        "Area": 178043.0,
+        "Perimeter": 1635.951,
+        "MajorAxisLength": 632.9955101998207,
+        "MinorAxisLength": 362.3502488143939,
+        "AspectRation": 1.746916173704793,
+        "Eccentricity": 0.8199484880288311,
+        "ConvexArea": 181333.0,
+        "EquivDiameter": 476.1211907311862,
+        "Extent": 0.8161120278694536,
+        "Solidity": 0.9818565842951917,
+        "roundness": 0.83597672171414,
+        "Compactness": 0.7521715131611071,
+        "ShapeFactor1": 0.0035552956881192786,
+        "ShapeFactor2": 0.0007019772130209878,
+        "ShapeFactor3": 0.5657619852110696,
+        "ShapeFactor4": 0.9883387624325494
+      }
+    },
+    {
+      "excel_row": 3502,
+      "true_label": "BOMBAY",
+      "features": {
+        "Area": 159402.0,
+        "Perimeter": 1508.083,
+        "MajorAxisLength": 529.6845987918518,
+        "MinorAxisLength": 384.0243697790122,
+        "AspectRation": 1.3792994415866373,
+        "Eccentricity": 0.6887428329414621,
+        "ConvexArea": 161419.0,
+        "EquivDiameter": 450.50741382342915,
+        "Extent": 0.7811908845871111,
+        "Solidity": 0.9875045688549675,
+        "roundness": 0.8807509929219366,
+        "Compactness": 0.8505201299999726,
+        "ShapeFactor1": 0.003322948261576717,
+        "ShapeFactor2": 0.00107260972355585,
+        "ShapeFactor3": 0.7233844915351701,
+        "ShapeFactor4": 0.9977638252268937
+      }
+    },
+    {
+      "excel_row": 3857,
+      "true_label": "BOMBAY",
+      "features": {
+        "Area": 223035.0,
+        "Perimeter": 1817.2779999999998,
+        "MajorAxisLength": 680.812554864904,
+        "MinorAxisLength": 419.9943465426474,
+        "AspectRation": 1.621004093196222,
+        "Eccentricity": 0.7870402976659665,
+        "ConvexArea": 225889.0,
+        "EquivDiameter": 532.8949069563407,
+        "Extent": 0.7610921152310559,
+        "Solidity": 0.9873654759638584,
+        "roundness": 0.8486725326848887,
+        "Compactness": 0.7827336660412864,
+        "ShapeFactor1": 0.0030524920073750936,
+        "ShapeFactor2": 0.0007067899288983465,
+        "ShapeFactor3": 0.6126719919544321,
+        "ShapeFactor4": 0.9931438067448171
+      }
+    },
+    {
+      "excel_row": 5190,
+      "true_label": "CALI",
+      "features": {
+        "Area": 83097.0,
+        "Perimeter": 1138.925,
+        "MajorAxisLength": 447.9528602479597,
+        "MinorAxisLength": 238.97249079460798,
+        "AspectRation": 1.8744955068195113,
+        "Eccentricity": 0.8458146527392664,
+        "ConvexArea": 83743.0,
+        "EquivDiameter": 325.27278774723504,
+        "Extent": 0.7608221937374108,
+        "Solidity": 0.9922859224054548,
+        "roundness": 0.8050168243153536,
+        "Compactness": 0.7261317353062188,
+        "ShapeFactor1": 0.005390722411735197,
+        "ShapeFactor2": 0.0009244605927259612,
+        "ShapeFactor3": 0.5272672970188205,
+        "ShapeFactor4": 0.9883601791546478
+      }
+    },
+    {
+      "excel_row": 4812,
+      "true_label": "CALI",
+      "features": {
+        "Area": 76416.0,
+        "Perimeter": 1037.519,
+        "MajorAxisLength": 392.50207913717287,
+        "MinorAxisLength": 249.43814288941206,
+        "AspectRation": 1.5735447457656384,
+        "Eccentricity": 0.772094426539126,
+        "ConvexArea": 77162.0,
+        "EquivDiameter": 311.92286394312646,
+        "Extent": 0.7584639358418279,
+        "Solidity": 0.9903320287187994,
+        "roundness": 0.892076394421698,
+        "Compactness": 0.7947037239364907,
+        "ShapeFactor1": 0.005136386085861245,
+        "ShapeFactor2": 0.0012637419901531863,
+        "ShapeFactor3": 0.6315540088385261,
+        "ShapeFactor4": 0.9937784922750883
+      }
+    },
+    {
+      "excel_row": 4814,
+      "true_label": "CALI",
+      "features": {
+        "Area": 76433.0,
+        "Perimeter": 1076.228,
+        "MajorAxisLength": 417.3471389808505,
+        "MinorAxisLength": 236.44355061111165,
+        "AspectRation": 1.7651026551672724,
+        "Eccentricity": 0.8240347299227166,
+        "ConvexArea": 77887.0,
+        "EquivDiameter": 311.95755820743096,
+        "Extent": 0.7505130546636424,
+        "Solidity": 0.9813319295903039,
+        "roundness": 0.8292437299169807,
+        "Compactness": 0.7474774092598842,
+        "ShapeFactor1": 0.005460300380475063,
+        "ShapeFactor2": 0.0010514499000380962,
+        "ShapeFactor3": 0.5587224773538685,
+        "ShapeFactor4": 0.9862025282789494
+      }
+    },
+    {
+      "excel_row": 12673,
+      "true_label": "DERMASON",
+      "features": {
+        "Area": 35326.0,
+        "Perimeter": 713.346,
+        "MajorAxisLength": 269.29182330573985,
+        "MinorAxisLength": 168.08929705672665,
+        "AspectRation": 1.6020759680782022,
+        "Eccentricity": 0.7812724792908881,
+        "ConvexArea": 35724.0,
+        "EquivDiameter": 212.08125838299424,
+        "Extent": 0.6956949860175666,
+        "Solidity": 0.9888590303437464,
+        "roundness": 0.8723763189714037,
+        "Compactness": 0.7875517933651044,
+        "ShapeFactor1": 0.007623048839544241,
+        "ShapeFactor2": 0.0018089433403443353,
+        "ShapeFactor3": 0.620237827232592,
+        "ShapeFactor4": 0.9936681175023755
+      }
+    },
+    {
+      "excel_row": 10203,
+      "true_label": "DERMASON",
+      "features": {
+        "Area": 24310.0,
+        "Perimeter": 573.919,
+        "MajorAxisLength": 211.35740922307184,
+        "MinorAxisLength": 146.6762132942528,
+        "AspectRation": 1.440979450424314,
+        "Eccentricity": 0.7200015811050431,
+        "ConvexArea": 24576.0,
+        "EquivDiameter": 175.9330933409397,
+        "Extent": 0.7365550674140282,
+        "Solidity": 0.9891764322916666,
+        "roundness": 0.9274566459730729,
+        "Compactness": 0.8323961482478978,
+        "ShapeFactor1": 0.008694257886592836,
+        "ShapeFactor2": 0.00257473495094488,
+        "ShapeFactor3": 0.6928833476179362,
+        "ShapeFactor4": 0.9984306654586528
+      }
+    },
+    {
+      "excel_row": 12536,
+      "true_label": "DERMASON",
+      "features": {
+        "Area": 34778.0,
+        "Perimeter": 687.774,
+        "MajorAxisLength": 257.16663818299565,
+        "MinorAxisLength": 172.84862940854492,
+        "AspectRation": 1.4878141589144842,
+        "Eccentricity": 0.7404359233428849,
+        "ConvexArea": 35160.0,
+        "EquivDiameter": 210.42985740336255,
+        "Extent": 0.7662040096937651,
+        "Solidity": 0.9891353811149033,
+        "roundness": 0.9238957279170537,
+        "Compactness": 0.818262659924123,
+        "ShapeFactor1": 0.007394520621743506,
+        "ShapeFactor2": 0.0020448465373076874,
+        "ShapeFactor3": 0.6695537806261008,
+        "ShapeFactor4": 0.9961715949702353
+      }
+    },
+    {
+      "excel_row": 7185,
+      "true_label": "HOROZ",
+      "features": {
+        "Area": 61658.0,
+        "Perimeter": 1044.245,
+        "MajorAxisLength": 401.537999126158,
+        "MinorAxisLength": 197.31966710106568,
+        "AspectRation": 2.034961871897408,
+        "Eccentricity": 0.8709285321915996,
+        "ConvexArea": 62813.0,
+        "EquivDiameter": 280.1881579390547,
+        "Extent": 0.7883949007122124,
+        "Solidity": 0.9816120866699568,
+        "roundness": 0.710549745912962,
+        "Compactness": 0.6977874038043986,
+        "ShapeFactor1": 0.006512342260958156,
+        "ShapeFactor2": 0.0009523782787539875,
+        "ShapeFactor3": 0.48690726090808295,
+        "ShapeFactor4": 0.990837711097952
+      }
+    },
+    {
+      "excel_row": 5746,
+      "true_label": "HOROZ",
+      "features": {
+        "Area": 45257.0,
+        "Perimeter": 888.846,
+        "MajorAxisLength": 361.56494620494135,
+        "MinorAxisLength": 159.95722608469748,
+        "AspectRation": 2.2603851983122816,
+        "Eccentricity": 0.8968166214648361,
+        "ConvexArea": 45957.0,
+        "EquivDiameter": 240.04791620857546,
+        "Extent": 0.615909090909091,
+        "Solidity": 0.9847683704332311,
+        "roundness": 0.7198509487284802,
+        "Compactness": 0.6639136861251812,
+        "ShapeFactor1": 0.007989149660935134,
+        "ShapeFactor2": 0.0009574735936284801,
+        "ShapeFactor3": 0.44078138262432565,
+        "ShapeFactor4": 0.9963357129756479
+      }
+    },
+    {
+      "excel_row": 6593,
+      "true_label": "HOROZ",
+      "features": {
+        "Area": 54791.0,
+        "Perimeter": 928.894,
+        "MajorAxisLength": 359.094872300939,
+        "MinorAxisLength": 195.49892695989845,
+        "AspectRation": 1.836812497567304,
+        "Eccentricity": 0.8388118727539697,
+        "ConvexArea": 55671.0,
+        "EquivDiameter": 264.12509895044866,
+        "Extent": 0.8000788528372419,
+        "Solidity": 0.9841928472633866,
+        "roundness": 0.7979703884721895,
+        "Compactness": 0.7355301323520402,
+        "ShapeFactor1": 0.006553902507728258,
+        "ShapeFactor2": 0.0011832639027717598,
+        "ShapeFactor3": 0.5410045755978099,
+        "ShapeFactor4": 0.9937239656991524
+      }
+    },
+    {
+      "excel_row": 1798,
+      "true_label": "SEKER",
+      "features": {
+        "Area": 45726.0,
+        "Perimeter": 811.4609999999999,
+        "MajorAxisLength": 269.91395148352916,
+        "MinorAxisLength": 216.76640616534826,
+        "AspectRation": 1.2451834961808623,
+        "Eccentricity": 0.5958516982868858,
+        "ConvexArea": 46322.0,
+        "EquivDiameter": 241.28852318865074,
+        "Extent": 0.7809068397233371,
+        "Solidity": 0.9871335434566728,
+        "roundness": 0.8726453369850745,
+        "Compactness": 0.8939460960148804,
+        "ShapeFactor1": 0.005902855082087415,
+        "ShapeFactor2": 0.0023253440158351934,
+        "ShapeFactor3": 0.799139622580246,
+        "ShapeFactor4": 0.9950754691811253
+      }
+    },
+    {
+      "excel_row": 1589,
+      "true_label": "SEKER",
+      "features": {
+        "Area": 43407.0,
+        "Perimeter": 766.597,
+        "MajorAxisLength": 267.183501350446,
+        "MinorAxisLength": 207.39965429469936,
+        "AspectRation": 1.2882543235621708,
+        "Eccentricity": 0.6304322944159161,
+        "ConvexArea": 43864.0,
+        "EquivDiameter": 235.09042710905777,
+        "Extent": 0.78042071197411,
+        "Solidity": 0.9895814335217946,
+        "roundness": 0.9281868358406892,
+        "Compactness": 0.8798837724665716,
+        "ShapeFactor1": 0.006155309082646716,
+        "ShapeFactor2": 0.002275783062437642,
+        "ShapeFactor3": 0.7741954530500056,
+        "ShapeFactor4": 0.9973606396738434
+      }
+    },
+    {
+      "excel_row": 1322,
+      "true_label": "SEKER",
+      "features": {
+        "Area": 41202.0,
+        "Perimeter": 738.357,
+        "MajorAxisLength": 255.753689940965,
+        "MinorAxisLength": 205.54517538535802,
+        "AspectRation": 1.2442699735543565,
+        "Eccentricity": 0.595056181773174,
+        "ConvexArea": 41593.0,
+        "EquivDiameter": 229.0415152809162,
+        "Extent": 0.7590361445783133,
+        "Solidity": 0.9905993797033155,
+        "roundness": 0.9497195294558044,
+        "Compactness": 0.8955550761898501,
+        "ShapeFactor1": 0.006207312507668681,
+        "ShapeFactor2": 0.0024629328589058966,
+        "ShapeFactor3": 0.8020188944894083,
+        "ShapeFactor4": 0.9979280286364303
+      }
+    },
+    {
+      "excel_row": 8636,
+      "true_label": "SIRA",
+      "features": {
+        "Area": 44083.0,
+        "Perimeter": 807.838,
+        "MajorAxisLength": 312.38341874777774,
+        "MinorAxisLength": 180.18625759240842,
+        "AspectRation": 1.733669498005818,
+        "Eccentricity": 0.8168774869018736,
+        "ConvexArea": 44837.0,
+        "EquivDiameter": 236.91394819756852,
+        "Extent": 0.7745273736734837,
+        "Solidity": 0.9831835314583938,
+        "roundness": 0.8488529256025736,
+        "Compactness": 0.7584075657640964,
+        "ShapeFactor1": 0.007086255897914791,
+        "ShapeFactor2": 0.0014461296196637413,
+        "ShapeFactor3": 0.5751820358082221,
+        "ShapeFactor4": 0.9971755512816052
+      }
+    },
+    {
+      "excel_row": 7658,
+      "true_label": "SIRA",
+      "features": {
+        "Area": 38607.0,
+        "Perimeter": 754.254,
+        "MajorAxisLength": 287.6272745372646,
+        "MinorAxisLength": 171.71060486900134,
+        "AspectRation": 1.6750699513096265,
+        "Eccentricity": 0.8022486816402675,
+        "ConvexArea": 39130.0,
+        "EquivDiameter": 221.71143205434947,
+        "Extent": 0.7890573904512753,
+        "Solidity": 0.9866342959366216,
+        "roundness": 0.8527872047603436,
+        "Compactness": 0.7708289570627102,
+        "ShapeFactor1": 0.007450132735961474,
+        "ShapeFactor2": 0.001622466944475601,
+        "ShapeFactor3": 0.5941772810463853,
+        "ShapeFactor4": 0.9952885092316551
+      }
+    },
+    {
+      "excel_row": 7737,
+      "true_label": "SIRA",
+      "features": {
+        "Area": 39367.0,
+        "Perimeter": 733.025,
+        "MajorAxisLength": 260.76152742803464,
+        "MinorAxisLength": 192.52214604929205,
+        "AspectRation": 1.3544495154405305,
+        "Eccentricity": 0.6744644485195891,
+        "ConvexArea": 39822.0,
+        "EquivDiameter": 223.88305241261375,
+        "Extent": 0.7989081905998864,
+        "Solidity": 0.9885741549897041,
+        "roundness": 0.9206713124528076,
+        "Compactness": 0.8585739415658291,
+        "ShapeFactor1": 0.006623860782585278,
+        "ShapeFactor2": 0.002220249451125716,
+        "ShapeFactor3": 0.7371492131358836,
+        "ShapeFactor4": 0.9984313945392659
+      }
+    }
+  ]
+}

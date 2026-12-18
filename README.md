@@ -54,6 +54,8 @@ npm.cmd --prefix frontend run dev -- --host 127.0.0.1
 
 The saved pipelines are loaded once per worker. Running the app does not require downloading the workbook or retraining. The [FastAPI entry point](backend/main.py) serves health, metadata, metrics, samples, single prediction and CSV prediction under `/api/`.
 
+The pages open without waiting for the prediction server. The frontend includes the read-only fields it needs from the metadata, metrics and samples endpoints. Both prediction buttons still call FastAPI. To refresh [the generated page data](frontend/src/project.json) after changing the experiment, samples or upload limits, run `& .\.venv\Scripts\python.exe -m scripts.export_page_data` from the repository root. The [exporter](scripts/export_page_data.py) calls the local app directly, so it works without a running server. Run the tests and rebuild the frontend with the updated file.
+
 ## Verify and reproduce
 
 The [downloader](scripts/download_data.py) checks the UCI archive and Excel workbook against the [recorded hashes](data/README.md). The original workbook stays local. Download it before running the Python tests or the notebook.

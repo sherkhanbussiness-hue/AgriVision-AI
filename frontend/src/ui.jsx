@@ -1,5 +1,5 @@
 import { createContext, useContext } from 'react'
-import { ArrowRight, AlertCircle, Leaf, RefreshCw } from 'lucide-react'
+import { ArrowRight, Leaf } from 'lucide-react'
 
 export const Language = createContext(false)
 export function useText() {
@@ -17,16 +17,6 @@ export function Intro({ kicker, title, children }) {
 
 export function Action({ href, children }) {
   return <a className="button" href={href}>{children}<ArrowRight className="forward" size={19}/></a>
-}
-
-export function LoadState({ failed, onRetry }) {
-  const t = useText()
-  return failed
-    ? <div className="notice error" role="alert"><AlertCircle size={20} />
-      <div>{t('Could not load the project data. Check the API connection.', 'ڈیٹا دستیاب نہیں۔ سرور سے رابطہ چیک کریں۔')}
-      <button className="link" onClick={onRetry}><RefreshCw size={16}/>{t('Try again','دوبارہ کوشش کریں')}</button></div>
-    </div>
-    : <div role="status" className="loading"><span className="spinner"/>{t('Loading project data…', 'ڈیٹا لوڈ ہو رہا ہے…')}</div>
 }
 
 export function Choices({ label, options, value, change, disabled }) {

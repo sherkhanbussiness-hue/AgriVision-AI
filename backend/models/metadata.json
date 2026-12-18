@@ -1,0 +1,190 @@
+{
+  "dataset": "UCI Dry Bean",
+  "doi": "10.24432/C50S4B",
+  "audit": {
+    "rows": 13611,
+    "columns": 17,
+    "dtypes": {
+      "Area": "int64",
+      "Perimeter": "float64",
+      "MajorAxisLength": "float64",
+      "MinorAxisLength": "float64",
+      "AspectRation": "float64",
+      "Eccentricity": "float64",
+      "ConvexArea": "int64",
+      "EquivDiameter": "float64",
+      "Extent": "float64",
+      "Solidity": "float64",
+      "roundness": "float64",
+      "Compactness": "float64",
+      "ShapeFactor1": "float64",
+      "ShapeFactor2": "float64",
+      "ShapeFactor3": "float64",
+      "ShapeFactor4": "float64",
+      "Class": "str"
+    },
+    "missing": 0,
+    "nonfinite": 0,
+    "duplicates": 68,
+    "class_counts": {
+      "BARBUNYA": 1322,
+      "BOMBAY": 522,
+      "CALI": 1630,
+      "DERMASON": 3546,
+      "HOROZ": 1928,
+      "SEKER": 2027,
+      "SIRA": 2636
+    },
+    "duplicates_by_class": {
+      "BARBUNYA": 0,
+      "BOMBAY": 0,
+      "CALI": 0,
+      "DERMASON": 0,
+      "HOROZ": 68,
+      "SEKER": 0,
+      "SIRA": 0
+    },
+    "clean_rows": 13543,
+    "clean_class_counts": {
+      "BARBUNYA": 1322,
+      "BOMBAY": 522,
+      "CALI": 1630,
+      "DERMASON": 3546,
+      "HOROZ": 1860,
+      "SEKER": 2027,
+      "SIRA": 2636
+    },
+    "sha256": "a9efa69741c6c5d95167c962a13da23a456f7e940402a5add12639790e01f714"
+  },
+  "features": [
+    "Area",
+    "Perimeter",
+    "MajorAxisLength",
+    "MinorAxisLength",
+    "AspectRation",
+    "Eccentricity",
+    "ConvexArea",
+    "EquivDiameter",
+    "Extent",
+    "Solidity",
+    "roundness",
+    "Compactness",
+    "ShapeFactor1",
+    "ShapeFactor2",
+    "ShapeFactor3",
+    "ShapeFactor4"
+  ],
+  "classes": [
+    "BARBUNYA",
+    "BOMBAY",
+    "CALI",
+    "DERMASON",
+    "HOROZ",
+    "SEKER",
+    "SIRA"
+  ],
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "3.0.5",
+    "scikit-learn": "1.9.0",
+    "scipy": "1.18.0",
+    "joblib": "1.5.3",
+    "threadpoolctl": "3.8.0",
+    "narwhals": "2.31.0",
+    "openpyxl": "3.1.5",
+    "matplotlib": "3.11.1",
+    "seaborn": "0.13.2"
+  },
+  "train_ranges": {
+    "Area": {
+      "min": 20420.0,
+      "max": 248424.0
+    },
+    "Perimeter": {
+      "min": 524.736,
+      "max": 1895.94
+    },
+    "MajorAxisLength": {
+      "min": 183.6011650038393,
+      "max": 726.3734931585373
+    },
+    "MinorAxisLength": {
+      "min": 122.51265345074418,
+      "max": 460.1984968278401
+    },
+    "AspectRation": {
+      "min": 1.0248675960667681,
+      "max": 2.430306446836626
+    },
+    "Eccentricity": {
+      "min": 0.21895126335356507,
+      "max": 0.9114229684680053
+    },
+    "ConvexArea": {
+      "min": 20684.0,
+      "max": 251082.0
+    },
+    "EquivDiameter": {
+      "min": 161.24376423134018,
+      "max": 562.4084464704349
+    },
+    "Extent": {
+      "min": 0.55531471681117,
+      "max": 0.8661946405648266
+    },
+    "Solidity": {
+      "min": 0.9192461570857022,
+      "max": 0.9946774999456888
+    },
+    "roundness": {
+      "min": 0.4896182562412148,
+      "max": 0.9906853996160323
+    },
+    "Compactness": {
+      "min": 0.6405767589768725,
+      "max": 0.9873029693778109
+    },
+    "ShapeFactor1": {
+      "min": 0.0027780126683855494,
+      "max": 0.010451169324378654
+    },
+    "ShapeFactor2": {
+      "min": 0.0005669885118613251,
+      "max": 0.0036649719644516834
+    },
+    "ShapeFactor3": {
+      "min": 0.41033858414131424,
+      "max": 0.9747671533422431
+    },
+    "ShapeFactor4": {
+      "min": 0.9476874027098624,
+      "max": 0.9997325300471389
+    }
+  },
+  "split": {
+    "seed": 42,
+    "stratified": true,
+    "test_fraction": 0.2,
+    "train_rows": 10834,
+    "test_rows": 2709,
+    "train_counts": {
+      "BARBUNYA": 1057,
+      "BOMBAY": 418,
+      "CALI": 1304,
+      "DERMASON": 2837,
+      "HOROZ": 1488,
+      "SEKER": 1621,
+      "SIRA": 2109
+    },
+    "test_counts": {
+      "BARBUNYA": 265,
+      "BOMBAY": 104,
+      "CALI": 326,
+      "DERMASON": 709,
+      "HOROZ": 372,
+      "SEKER": 406,
+      "SIRA": 527
+    }
+  }
+}
